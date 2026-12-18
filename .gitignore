@@ -4,3 +4,5 @@ AnalyzingSimulation/SimulatedDonations/**
 AnalyzingSimulation/SimulationLogs/**
 id_rsa
 id_rsa.pub
+.Rhistory
+/README.html
